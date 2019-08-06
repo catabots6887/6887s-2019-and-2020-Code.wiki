@@ -7,4 +7,4 @@ Red Card? This was gained by continued on-field 'defense' where 6887 kept blocki
 How'd they finish? Not so clear. They ended this tournament in 34th
 
 
-More can be found on www.thebluelliance.com/teams/6887
+More can be found on www.thebluealliance.com/team/6887
